@@ -7,8 +7,7 @@ class DialogflowService {
   static LANGUAGE_CODE = "es";
 
   // Token de acceso
-  static ACCESS_TOKEN =
-    "ya29.a0AQQ_BDQ25BvqjNE0egsRfDntRhUkISHAhiiv3GVvwkobL_On2jqJDt4Pwpk86-SYrZzDhisA8pzyD1IW9vElx17SNn-HqNnF8zMOOz-sAG_I2pgbQAv3Z22PjNN-vgpojKOy1E8y81J-Cp7pq4aaYSIxv7vX4vMavYr4T1meFJBt8QkFkPaBjbW-G2XAJr42Q_p7y1MaCgYKAToSARcSFQHGX2Mid5ZlOJJvEDv5ZDN3bqHD1w0206"; // Lo configuraremos después
+  static ACCESS_TOKEN = "ACCESS_TOKEN"; // Lo configuraremos después
 
   static async detectIntent(message) {
     try {
